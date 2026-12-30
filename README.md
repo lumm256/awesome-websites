@@ -46,6 +46,7 @@
 - [Steam](https://store.steampowered.com/) - Digital distribution platform for video games
 - [Itch.io](https://itch.io/) - Platform for independent game developers
 - [GameDev.net](https://www.gamedev.net/) - Game development community and resources
+- [Eat the Earth Guide](https://www.eattheearthguide.fyi/) - Independent EN/ZH guide with a free 15-utensil calculator and 20-flavor local checklist.
 
 ## Development Tools
 

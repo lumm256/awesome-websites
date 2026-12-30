@@ -46,6 +46,7 @@
 - [Steam](https://store.steampowered.com/) - 视频游戏数字发行平台
 - [Itch.io](https://itch.io/) - 独立游戏开发者平台
 - [GameDev.net](https://www.gamedev.net/) - 游戏开发社区和资源
+- [Eat the Earth Guide](https://www.eattheearthguide.fyi/) - 独立中英双语伴随攻略，提供免费的15餐具热量计算器和20口味本地清单。
 
 ## 开发工具
 
